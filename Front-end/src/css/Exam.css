@@ -1,0 +1,131 @@
+/* ===== Global ===== */
+.exam-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.loading {
+  text-align: center;
+  font-size: 18px;
+}
+
+/* ===== Progress Bar ===== */
+.progress-container {
+  width: 100%;
+  max-width: 800px;
+  margin-bottom: 30px;
+}
+
+.progress-text {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 10px;
+  background: #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #3b82f6, #2563eb);
+  transition: width 0.3s ease;
+}
+
+/* ===== Question Card ===== */
+.question-card {
+  width: 100%;
+  max-width: 800px;
+  background: white;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+.question-text {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* ===== Options ===== */
+.option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  border-radius: 12px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  margin-bottom: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.option:hover {
+  background: #eef2ff;
+  border-color: #3b82f6;
+}
+
+.option input {
+  accent-color: #2563eb;
+}
+
+/* ===== Navigation ===== */
+.navigation {
+  margin-top: 30px;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-btn {
+  padding: 10px 26px;
+  border-radius: 20px;
+  border: none;
+  background: #e5e7eb;
+  color: #374151;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.nav-btn:hover:not(:disabled) {
+  background: #d1d5db;
+}
+
+.nav-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* ===== Finish Button ===== */
+.finish-btn {
+  padding: 10px 30px;
+  border-radius: 22px;
+  border: none;
+  background: #d1d5db;
+  color: #6b7280;
+  font-weight: 600;
+  cursor: not-allowed;
+  transition: all 0.3s ease;
+}
+
+.finish-btn.active {
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+.finish-btn.active:hover {
+  background: #1d4ed8;
+}

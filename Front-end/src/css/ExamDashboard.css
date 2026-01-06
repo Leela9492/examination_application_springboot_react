@@ -1,0 +1,64 @@
+.exam-dashboard {
+    min-height: 100vh;
+    background: #3f48cc;
+    padding: 40px 20px;
+}
+
+/* Exam Row */
+.exam-row {
+    background: #d9d4f2;
+    border-radius: 60px;
+    padding: 20px 30px;
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Image */
+.exam-image {
+    width: 100px;
+    height: 80px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.exam-image img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+/* Exam Info */
+.exam-info {
+    display: flex;
+    flex: 1;
+    justify-content: space-around;
+    font-size: 18px;
+    font-weight: 600;
+    color: #000;
+}
+
+/* Start Button */
+.exam-action {
+    margin-left: 20px;
+}
+
+.start-btn {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.start-btn:hover {
+    background: #218838;
+}
